@@ -1,0 +1,44 @@
+# Build
+build/
+out/
+bin/
+obj/
+Debug/
+Release/
+x64/
+x86/
+
+# VS
+.vs/
+*.sln
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+*.user
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+compile_commands.json
+CMakeUserPresets.json
+
+# Compiled
+*.exe
+*.dll
+*.pdb
+*.lib
+*.exp
+*.ilk
+*.obj
+*.o
+
+# IDE
+.idea/
+.vscode/  # Wait, we DO want .vscode in git!
+!.vscode/  # This line tells git to keep .vscode folder
+.vscode/*.swp
+
+# OS
+.DS_Store
+Thumbs.db
